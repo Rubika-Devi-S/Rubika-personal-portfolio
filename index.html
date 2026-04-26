@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rubika Devi S — Portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor" id="cursor"></div>
+
+    <!-- LOADER -->
+    <div id="loader">
+      <p class="loader-text">Rubika Devi S</p>
+    </div>
+
+    <!-- NAV -->
+    <nav>
+      <a class="nav-logo" href="#intro">Rubika Devi S</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about" onclick="closeMobile()">About</a>
+      <a href="#skills" onclick="closeMobile()">Skills</a>
+      <a href="#projects" onclick="closeMobile()">Projects</a>
+      <a href="#contact" onclick="closeMobile()">Contact</a>
+    </div>
+
+    <!-- HERO -->
+    <section id="intro">
+      <div class="hero-grid"></div>
+      <div class="hero-circle"></div>
+      <p class="hero-eyebrow">
+        Aspiring Full Stack Developer & MERN Stack (Learning React Js)
+      </p>
+      <h1 class="hero-name">Rubika<br /><span>Devi S.</span></h1>
+      <p class="hero-sub">
+        I build production-ready web applications — from elegant frontends to
+        robust Node.js backends.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View Projects &#8594;</a>
+        <a href="#contact" class="btn-outline">Get in Touch</a>
+      </div>
+      <div class="scroll-indicator">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="section-label">About Me</div>
+      <div class="about-inner">
+        <div class="about-text">
+          <h2 class="section-heading">
+            Passionate about building things that work.
+          </h2>
+          <p>
+            I'm a <strong>BCA student</strong> with a deep interest in
+            full-stack development. I love crafting web applications that are
+            both functional and visually compelling.
+          </p>
+          <p>
+            From responsive Frontends using HTML, CSS, and JavaScript to Backend
+            systems with Node.js and Express — I enjoy the full journey from
+            idea to deployed product.
+          </p>
+          <div class="about-stats">
+            <div class="stat-box">
+              <div class="stat-num">6+</div>
+              <div class="stat-label">Projects Built</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">8+</div>
+              <div class="stat-label">Technologies</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">3</div>
+              <div class="stat-label">Live Deployments</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">&#8734;</div>
+              <div class="stat-label">Curiosity</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-right">
+          <blockquote class="about-quote">
+            "I enjoy building responsive websites and I'm currently learning
+            backend technologies to become a complete full-stack developer."
+          </blockquote>
+          <p style="font-size: 13px; color: var(--muted); line-height: 1.8">
+            Currently exploring deeper backend patterns — REST APIs, caching
+            strategies, cron jobs, and database design — while building projects
+            that reflect real-world engineering.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="skills-inner">
+        <div>
+          <div class="section-label">Skills</div>
+          <h2 class="section-heading">Tools I work with.</h2>
+          <p
+            style="
+              font-size: 14px;
+              color: var(--muted);
+              line-height: 1.8;
+              margin-top: 1rem;
+            ">
+            A growing toolkit spanning frontend, backend, and development
+            workflow.
+          </p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-item">HTML5</div>
+          <div class="skill-item">CSS3</div>
+          <div class="skill-item">JavaScript</div>
+          <div class="skill-item">Bootstrap</div>
+          <div class="skill-item">Node.js</div>
+          <div class="skill-item">Express.js</div>
+          <div class="skill-item">Python</div>
+          <div class="skill-item">Git &amp; GitHub</div>
+          <div class="skill-item">REST APIs</div>
+          <div class="skill-item">Flask</div>
+          <div class="skill-item">IoT</div>
+          <div class="skill-item">MS Office</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="section-label">Projects</div>
+      <h2 class="section-heading" style="margin-bottom: 3rem">
+        Selected work.
+      </h2>
+      <div class="projects-list">
+        <div class="project-row">
+          <span class="project-num">01</span>
+          <div class="project-info">
+            <span class="project-title">Weather Dashboard</span>
+            <span class="project-desc"
+              >Production-ready full-stack app with Node.js & Express.js —
+              middleware, server-side caching, secure REST API via env
+              variables, and cron job scheduling. Deployed on Render.</span
+            >
+            <div class="project-tags">
+              <span class="ptag">Node.js</span>
+              <span class="ptag">Express</span>
+              <span class="ptag">REST API</span>
+              <span class="ptag">Cron</span>
+              <span class="ptag">Render</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a
+              class="plink featured"
+              href="https://weather-dashboard-4v4s.onrender.com/"
+              target="_blank"
+              >Live</a
+            >
+            <a
+              class="plink"
+              href="https://github.com/Rubika-Devi-S/Weather-Dashboard"
+              target="_blank"
+              >GitHub</a
+            >
+          </div>
+        </div>
+
+        <div class="project-row">
+          <span class="project-num">02</span>
+          <div class="project-info">
+            <span class="project-title">To-Do App</span>
+            <span class="project-desc"
+              >Full-stack task management with complete CRUD operations, RESTful
+              API routes, ORM-based database integration, and a responsive
+              animated UI.</span
+            >
+            <div class="project-tags">
+              <span class="ptag">Node.js</span>
+              <span class="ptag">Express</span>
+              <span class="ptag">CRUD</span>
+              <span class="ptag">ORM</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a
+              class="plink featured"
+              href="https://to-do-app-o75q.onrender.com"
+              target="_blank"
+              >Live</a
+            >
+            <a
+              class="plink"
+              href="https://github.com/Rubika-Devi-S/TO-DO-APP"
+              target="_blank"
+              >GitHub</a
+            >
+          </div>
+        </div>
+
+        <div class="project-row">
+          <span class="project-num">03</span>
+          <div class="project-info">
+            <span class="project-title">StyleMate ChatBot</span>
+            <span class="project-desc"
+              >A web-based chatbot offering fashion styling advice, skincare
+              tips, and outfit recommendations in a clean conversational
+              UI.</span
+            >
+            <div class="project-tags">
+              <span class="ptag">HTML</span>
+              <span class="ptag">CSS</span>
+              <span class="ptag">JavaScript</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a
+              class="plink featured"
+              href="https://rubika-devi-s.github.io/Stylemate_chatbot/"
+              target="_blank"
+              >Live</a
+            >
+            <a
+              class="plink"
+              href="https://github.com/Rubika-Devi-S/Stylemate_chatbot"
+              target="_blank"
+              >GitHub</a
+            >
+          </div>
+        </div>
+
+        <div class="project-row">
+          <span class="project-num">04</span>
+          <div class="project-info">
+            <span class="project-title">Leap Year Checker</span>
+            <span class="project-desc"
+              >A Flask web application that checks if a given year is a leap
+              year — built with Python and Flask, demonstrating server-side
+              rendering and form handling.</span
+            >
+            <div class="project-tags">
+              <span class="ptag">Python</span>
+              <span class="ptag">Flask</span>
+              <span class="ptag">HTML</span>
+              <span class="ptag">CSS</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a
+              class="plink featured"
+              href="https://leapyear-checker-flask-app.onrender.com/"
+              target="_blank"
+              >Live</a
+            >
+          </div>
+        </div>
+
+        <div class="project-row">
+          <span class="project-num">05</span>
+          <div class="project-info">
+            <span class="project-title">Portfolio Website</span>
+            <span class="project-desc"
+              >Personal portfolio showcasing all projects and skills. Fully
+              responsive, built with HTML, CSS, and JavaScript. Deployed on
+              Neocities.</span
+            >
+            <div class="project-tags">
+              <span class="ptag">HTML</span>
+              <span class="ptag">CSS</span>
+              <span class="ptag">JavaScript</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a
+              class="plink featured"
+              href="https://rubika-devi-s.neocities.org/portfolio_rubika/"
+              target="_blank"
+              >Live</a
+            >
+          </div>
+        </div>
+
+        <div class="project-row">
+          <span class="project-num">06</span>
+          <div class="project-info">
+            <span class="project-title">Smart Landslide Detection System</span>
+            <span class="project-desc"
+              >IoT-based hardware system that detects landslides using physical
+              sensors and triggers real-time alerts, demonstrating embedded
+              systems and hardware integration.</span
+            >
+            <div class="project-tags">
+              <span class="ptag">IoT</span>
+              <span class="ptag">Sensors</span>
+              <span class="ptag">Embedded</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <span class="hw-badge">Hardware</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="contact-inner">
+        <div>
+          <div class="section-label">Contact</div>
+          <h2 class="contact-heading">
+            Let's work<br /><span>together.</span>
+          </h2>
+          <p
+            style="
+              font-size: 14px;
+              color: var(--muted);
+              line-height: 1.8;
+              margin-top: 1.5rem;
+            ">
+            Open to internships, collaborations, and exciting projects. Don't
+            hesitate to reach out.
+          </p>
+        </div>
+        <div class="contact-links">
+          <a class="contact-link" href="mailto:rubikasakthi0907@gmail.com">
+            <div>
+              <div class="contact-link-label">Email</div>
+              <div class="contact-link-value">rubikasakthi0907@gmail.com</div>
+            </div>
+            <span class="contact-link-arrow">&#8599;</span>
+          </a>
+          <a
+            class="contact-link"
+            href="https://www.linkedin.com/in/rubika-devi-7a892033b/"
+            target="_blank">
+            <div>
+              <div class="contact-link-label">LinkedIn</div>
+              <div class="contact-link-value">Rubika Devi S</div>
+            </div>
+            <span class="contact-link-arrow">&#8599;</span>
+          </a>
+          <a
+            class="contact-link"
+            href="https://github.com/Rubika-Devi-S"
+            target="_blank">
+            <div>
+              <div class="contact-link-label">GitHub</div>
+              <div class="contact-link-value">Rubika-Devi-S</div>
+            </div>
+            <span class="contact-link-arrow">&#8599;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <span class="footer-logo">Rubika Devi S</span>
+      <p>&copy; 2025 Rubika Devi S. All rights reserved.</p>
+      <p style="font-size: 12px; color: var(--muted)">
+        BCA Student &middot; Full Stack Developer
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
